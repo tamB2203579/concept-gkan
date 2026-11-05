@@ -1,0 +1,16 @@
+tqdm
+pyyaml
+pandas
+matplotlib
+python-dotenv
+
+openai
+librosa
+transformers
+sentence-transformers
+torch_geometric
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.11.0
+torchaudio==2.11.0
+torchvision==0.26.0
